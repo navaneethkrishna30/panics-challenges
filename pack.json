@@ -1,6 +1,6 @@
 {
   "name": "Panic's Challenges",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "summary": "Beat Minecraft with friends while something goes wrong.",
   "minecraft": "26.4.1",
   "fabricLoader": "0.20.1",
@@ -92,12 +92,12 @@
     { "project": "puzzles-lib", "version": "26.4.6" }
   ],
   "local": [
-    "mods/damage-swap-1.0.0.jar",
-    "mods/health-trouble-1.0.0.jar",
-    "mods/inventory-trouble-1.0.0.jar",
-    "mods/random-chunks-1.1.0.jar",
-    "mods/random-drops-1.0.0.jar",
-    "mods/random-explosions-2.1.0.jar",
-    "mods/voice-block-deleter-1.5.0.jar"
+    "mods/damage-swap-1.0.1.jar",
+    "mods/inventory-swap-1.1.0.jar",
+    "mods/random-chunks-1.1.1.jar",
+    "mods/random-drops-1.0.1.jar",
+    "mods/random-explosions-2.1.1.jar",
+    "mods/shared-health-1.1.0.jar",
+    "mods/voice-block-deleter-1.6.0.jar"
   ]
 }

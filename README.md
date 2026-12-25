@@ -6,17 +6,17 @@ A Fabric modpack for beating Minecraft with friends while something goes wrong. 
 
 | Challenge | Id | What goes wrong |
 |---|---|---|
-| Random Drops | `random-drops` | Every block drops one fixed random item, new in every run |
-| Damage Swap | `damage-swap` | Take damage and you swap places with someone |
-| Shared Health | `shared-health` | One health bar for everyone. If one dies, all die |
-| Health Swap | `health-swap` | Health bars change owners every minute |
-| No Natural Regen | `no-natural-regen` | Food no longer heals you |
-| Shared Inventory | `shared-inventory` | Everyone uses the same inventory and armor |
-| Inventory Shuffle | `inventory-shuffle` | Inventories change owners every 3 minutes |
-| Random Explosions | `tnt-timer`, `tnt-random`, `creeper-timer`, `creeper-random`, `charged-creeper-timer`, `charged-creeper-random` | Lit TNT or creepers appear on you, on a timer or at random |
-| Random Chunks | `random-chunks` | Every chunk you enter turns into one random block |
-| Voice Block Deleter | `voice-block-deleter` | Say a block's name and it's gone |
-| Mob Names | `mob-names` | Say a mob's name and it spawns on everyone |
+| [Random Drops](https://github.com/navaneethkrishna30/random-drops) | `random-drops` | Every block drops one fixed random item, new in every run |
+| [Damage Swap](https://github.com/navaneethkrishna30/damage-swap) | `damage-swap` | Take damage and you swap places with someone |
+| [Shared Health](https://github.com/navaneethkrishna30/shared-health) | `shared-health` | One health bar for everyone. If one dies, all die |
+| [Health Swap](https://github.com/navaneethkrishna30/shared-health) | `health-swap` | Health bars change owners every minute |
+| [No Natural Regen](https://github.com/navaneethkrishna30/shared-health) | `no-natural-regen` | Food no longer heals you |
+| [Shared Inventory](https://github.com/navaneethkrishna30/inventory-swap) | `shared-inventory` | Everyone uses the same inventory and armor |
+| [Inventory Swap](https://github.com/navaneethkrishna30/inventory-swap) | `inventory-swap` | Inventories change owners every 3 minutes |
+| [Random Explosions](https://github.com/navaneethkrishna30/random-explosions) | `tnt-timer`, `tnt-random`, `creeper-timer`, `creeper-random`, `charged-creeper-timer`, `charged-creeper-random` | Lit TNT or creepers appear on you, on a timer or at random |
+| [Random Chunks](https://github.com/navaneethkrishna30/random-chunks) | `random-chunks` | Every chunk you enter turns into one random block |
+| [Voice Block Deleter](https://github.com/navaneethkrishna30/voice-block-deleter) | `voice-block-deleter` | Say a block's name and it's gone |
+| [Voice Mob Spawner](https://github.com/navaneethkrishna30/voice-block-deleter) | `voice-mob-spawner` | Say a mob's name and it spawns on everyone |
 
 ## Play
 
@@ -39,4 +39,8 @@ Challenges can run together.
 
 `build.ps1` reads `pack.json`, gets the other mods from Modrinth and makes both files. Put the jars of the challenge mods into `mods` first.
 
-The challenge mods are MIT licensed. Every other mod keeps its own license and is downloaded from Modrinth.
+## License
+
+[MIT](LICENSE.txt). You can freely use, copy, change and share this modpack, also in your own mods, modpacks and videos. In return, credit it with a link to this repository: <https://github.com/navaneethkrishna30/panics-challenges>. The license text has that link, so keep the text with every copy.
+
+Every other mod in the pack keeps its own license and is downloaded from Modrinth.

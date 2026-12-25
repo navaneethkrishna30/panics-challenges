@@ -8,9 +8,9 @@ $icons = @{
 '................','..GGgGGgGG......','..gGGgGggG......','..dgddgdgd......','..bddwwwdb......','..dbwbddwd......','..ddbddwdb......','..bddbwddd......','..dddddbbd......','..dbdwddbd..CC..','...........CccC.','..........CcccccC','..........tcccct','...........tcct.','............tt..','................'))
 'damage-swap' = @('#4a2b5e','#1a1024',@(
 '................','.........PP.....','..PPPPPPPPPP....','..PPPPPPPPPPP...','..PPPPPPPPPP....','.........PP.....','.....RR..rr.....','....RRRrrrrr....','....RRrrrrrr....','.....rrrrrr.....','.....pprrm......','....pp..m.......','...ppppppppppp..','..pppppppppppp..','...ppppppppppp..','....pp..........'))
-'health-trouble' = @('#5e2b33','#1f0f14',@(
+'shared-health' = @('#5e2b33','#1f0f14',@(
 '................','................','...RRR...rrr....','..RRRRr.rrrrr...','.RRwRrr..rrrrr..','.RRRRrrr.rrrrr..','.RRrrrr..rrrrr..','.Rrrrrrr.rrrrm..','..rrrrr..rrrm...','...rrrrr.rrm....','....rrr..rm.....','.....rrr.m......','......r.........','................','................','................'))
-'inventory-trouble' = @('#5e4a2b','#1f170d',@(
+'inventory-swap' = @('#5e4a2b','#1f170d',@(
 '................','..nnnnnnnnnnnn..','.nOOOOOOOOOOOOn.','.nOooooooooooon.','.nOooooooooooon.','.nnnnnnSSnnnnnn.','.nOooooSsooooon.','.nOooooooooooon.','.nOoyooooooroon.','.nOyyyoooorrron.','.nOoyooooooroon.','.nOoyyyyrrrroon.','.noooooooooooon.','..nnnnnnnnnnnn..','................','................'))
 }
 foreach ($id in $icons.Keys) {
